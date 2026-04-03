@@ -13,8 +13,8 @@ This project analyzes global tech layoffs from 2024 to 2026, focusing on trends 
 
 ---
 
-## 📊 Mention dataset source
--Kaggle / source link (if available)
+## 📊 Dataset source
+-Kaggle
 
 ---
 
